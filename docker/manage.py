@@ -4,6 +4,9 @@
 新闻爬虫容器管理工具 - supercronic
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import subprocess
